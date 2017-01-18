@@ -12,7 +12,10 @@ Welcome to the calligraphy-guides wiki!
 ```
 print.print_headerleft; 
 print.print_headerright;
-# for all edges
 print.print_margin;0
+print.print_margin_bottom;0
+print.print_margin_left;0
+print.print_margin_right;0
+print.print_margin_top;0
 print.print_shrink_to_fit;false
 ```
