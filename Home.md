@@ -1,13 +1,14 @@
 Welcome to the calligraphy-guides wiki!
 
-Sample pages:
+## Sample pages
 
-https://crccheck.github.io/calligraphy-guides/#nib=2.5&x=4&height=6&spacing=2&lines=9&gutter=70
-https://crccheck.github.io/calligraphy-guides/#nib=2.4&x=4&height=6&spacing=2&lines=10&gutter=50
+* https://crccheck.github.io/calligraphy-guides/#nib=2.5&x=4&height=6&spacing=2&lines=9&gutter=70
+* https://crccheck.github.io/calligraphy-guides/#nib=2.4&x=4&height=6&spacing=2&lines=10&gutter=50
 
-Printing notes:
-Chrome has a bug where it won't print dashed borders.
-Firefox's print dialog is broken. These `about:config` values may help:
+## Printing notes
+**Chrome** has a bug where it won't print dashed borders.
+
+**Firefox**'s print dialog is broken. These `about:config` values may help:
 ```
 print.print_headerleft; 
 print.print_headerright;
