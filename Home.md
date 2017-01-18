@@ -6,6 +6,12 @@ Welcome to the calligraphy-guides wiki!
 * https://crccheck.github.io/calligraphy-guides/#nib=2.4&x=4&height=6&spacing=2&lines=10&gutter=50
 
 ## Printing notes
+
+### Tips
+
+* set margins to 0
+* disable any headers and footers
+
 **Chrome** has a bug where it won't print some dashed borders.
 
 **Firefox**'s print dialog is broken. These `about:config` values may help:
